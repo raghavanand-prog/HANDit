@@ -28,11 +28,11 @@
     "bench": "playwright test -c playwright.bench.config.ts"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@biomejs/biome": "2.6.2",
-    "@playwright/test": "1.64.1",
-    "@types/node": "26.6.5",
-    "typescript": "7.0.2"
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
